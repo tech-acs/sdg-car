@@ -1,0 +1,37 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2001,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",17.8
+2005,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",19.3
+2006,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",19.3
+2010,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",55.0
+2011,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",56.0
+2012,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",63.0
+2014,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",62.0
+2015,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",59.0
+2016,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",58.0
+2017,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",59.44
+2018,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",57.08
+2019,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",55.5
+2020,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",56.0
+2021,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",56.0
+2022,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",57.77
+2023,A,0,Data based on the ITU DataHub,IT_MOB_2GNTWK,140,PT,2025-03-06T00:00:00,2023,"Augmentation de la population, mais stagnation du niveau de couverture",59.59594
+2012,A,0,ITU estimate.,IT_MOB_3GNTWK,140,PT,2025-03-06T00:00:00,2023,Taux de pénétration : 2%,0.0
+2013,A,0,ITU estimate.,IT_MOB_3GNTWK,140,PT,2025-03-06T00:00:00,2023,Taux de pénétration : 2%,20.0
+2014,A,0,ITU estimate.,IT_MOB_3GNTWK,140,PT,2025-03-06T00:00:00,2023,Taux de pénétration : 2%,23.0
+2015,A,0,ITU estimate.,IT_MOB_3GNTWK,140,PT,2025-03-06T00:00:00,2023,Taux de pénétration : 2%,23.0
+2016,A,0,ITU estimate.,IT_MOB_3GNTWK,140,PT,2025-03-06T00:00:00,2023,Taux de pénétration : 2%,23.0
+2017,A,0,ITU estimate.,IT_MOB_3GNTWK,140,PT,2025-03-06T00:00:00,2023,Taux de pénétration : 2%,30.63
+2018,A,0,ITU estimate.,IT_MOB_3GNTWK,140,PT,2025-03-06T00:00:00,2023,Taux de pénétration : 2%,37.46
+2019,A,0,ITU estimate.,IT_MOB_3GNTWK,140,PT,2025-03-06T00:00:00,2023,Taux de pénétration : 2%,40.87
+2020,A,0,ITU estimate.,IT_MOB_3GNTWK,140,PT,2025-03-06T00:00:00,2023,Taux de pénétration : 2%,40.87
+2021,A,0,ITU estimate.,IT_MOB_3GNTWK,140,PT,2025-03-06T00:00:00,2023,Taux de pénétration : 2%,47.62953
+2022,A,0,ITU estimate.,IT_MOB_3GNTWK,140,PT,2025-03-06T00:00:00,2023,Taux de pénétration : 2%,57.77
+2023,A,0,ITU estimate.,IT_MOB_3GNTWK,140,PT,2025-03-06T00:00:00,2023,Taux de pénétration : 2%,59.59594
+2014,A,0,ITU estimate.,IT_MOB_4GNTWK,140,PT,2025-03-06T00:00:00,2023,Technologies non encore déployées en Centrafrique,0.23
+2015,A,0,ITU estimate.,IT_MOB_4GNTWK,140,PT,2025-03-06T00:00:00,2023,Technologies non encore déployées en Centrafrique,0.3
+2019,A,0,ITU estimate.,IT_MOB_4GNTWK,140,PT,2025-03-06T00:00:00,2023,Technologies non encore déployées en Centrafrique,0.0
+2020,A,0,ITU estimate.,IT_MOB_4GNTWK,140,PT,2025-03-06T00:00:00,2023,Technologies non encore déployées en Centrafrique,0.0
+2021,A,0,ITU estimate.,IT_MOB_4GNTWK,140,PT,2025-03-06T00:00:00,2023,Technologies non encore déployées en Centrafrique,0.3
+2022,A,0,ITU estimate.,IT_MOB_4GNTWK,140,PT,2025-03-06T00:00:00,2023,Technologies non encore déployées en Centrafrique,0.3
+2023,A,0,ITU estimate.,IT_MOB_4GNTWK,140,PT,2025-03-06T00:00:00,2023,Technologies non encore déployées en Centrafrique,0.3
+2021,A,0,Data based on the ITU DataHub,IT_MOB_5GNTWK,140,PT,2025-03-08T00:00:00,2023,Data not available,0.0

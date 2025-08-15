@@ -1,0 +1,6 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,EDUCATION_LEV,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2016,A,0,Source: UIS Dynamic Template based on Annuaire Statistique 2016/2017 (https://reliefweb.int/sites/reliefweb.int/files/resources/annuaire_statistique_2017-2018-vf.pdf) Data extracted on 25 February 2025.,SE_ACS_ELECT,140,ISCED11_1,PT,2025-03-05T00:00:00,2017,3.74516
+2017,A,0,Source: UIS Dynamic Template based on Annuaire Statistique 2016/2017 (https://reliefweb.int/sites/reliefweb.int/files/resources/annuaire_statistique_2017-2018-vf.pdf) Data extracted on 25 February 2025.,SE_ACS_ELECT,140,ISCED11_1,PT,2025-03-05T00:00:00,2017,3.78436
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_ELECT,140,ISCED11_2,PT,2025-03-05T00:00:00,2016,37.42331
+2016,A,0,SOURCE: UIS Education Survey Data extracted on 25 February 2025.,SE_ACS_ELECT,140,ISCED11_3,PT,2025-03-05T00:00:00,2016,37.42331
+2017,A,0,Source: UIS Dynamic Template based on Annuaire Statistique 2016/2017 (https://reliefweb.int/sites/reliefweb.int/files/resources/annuaire_statistique_2017-2018-vf.pdf) Data extracted on 25 February 2025.,SE_ACS_SANIT,140,ISCED11_1,PT,2025-03-05T00:00:00,2017,41.12817

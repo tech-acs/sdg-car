@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2019,A,0,ILO estimates based on national sources,SI_COV_BENFTS,140,None,None,PT,2025-03-15T00:00:00,2019,3.54
+2017,A,0,ILO estimates based on national sources,SI_COV_CHLD,140,None,Y0T14,PT,2025-03-15T00:00:00,2019,1.0
+2019,A,0,ILO estimates based on national sources,SI_COV_CHLD,140,None,Y0T14,PT,2025-03-15T00:00:00,2019,4.88
+2019,A,0,ILO estimates based on national sources,SI_COV_DISAB,140,None,None,PT,2025-03-15T00:00:00,2019,0.33
+2020,A,0,ILO estimates based on national sources,SI_COV_MATNL,140,F,Y15T49,PT,2025-03-15T00:00:00,2020,0.1
+2019,A,0,ILO estimates based on national sources,SI_COV_PENSN,140,None,Y_GE65,PT,2025-03-15T00:00:00,2019,4.74

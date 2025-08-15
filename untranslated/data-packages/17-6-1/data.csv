@@ -1,0 +1,51 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.01774
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.01312
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.04014
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.01561
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.01291
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.01246
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.01009
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.00976
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.01608
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2019,,0.0
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2019,,0.03713
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2019,,0.01112
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2019,,0.00874
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2019,,0.00847
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2019,,0.0076
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2019,,0.003
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2019,,0.00189
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2019,,0.00165
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2019,,0.00123
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2019,,0.00113
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2019,,0.0
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2019,,0.0
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2019,,0.0
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2019,,0.0
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,140,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2019,,0.0
+2011,A,0,ITU estimate.,IT_NET_BBNDN,140,None,NUMBER,2025-03-24T00:00:00,2022,Nombre de clients Internet par satellite (Wimax). Les données de l'Internet large bande fixe ne sont pas disponibles.,810.0
+2012,A,0,ITU estimate.,IT_NET_BBNDN,140,None,NUMBER,2025-03-24T00:00:00,2022,Nombre de clients Internet par satellite (Wimax). Les données de l'Internet large bande fixe ne sont pas disponibles.,605.0
+2015,A,0,ITU estimate.,IT_NET_BBNDN,140,None,NUMBER,2025-03-24T00:00:00,2022,Nombre de clients Internet par satellite (Wimax). Les données de l'Internet large bande fixe ne sont pas disponibles.,1858.0
+2016,A,0,ITU estimate.,IT_NET_BBNDN,140,None,NUMBER,2025-03-24T00:00:00,2022,Nombre de clients Internet par satellite (Wimax). Les données de l'Internet large bande fixe ne sont pas disponibles.,736.0
+2017,A,0,ITU estimate.,IT_NET_BBNDN,140,None,NUMBER,2025-03-24T00:00:00,2022,Nombre de clients Internet par satellite (Wimax). Les données de l'Internet large bande fixe ne sont pas disponibles.,619.0
+2018,A,0,ITU estimate.,IT_NET_BBNDN,140,None,NUMBER,2025-03-24T00:00:00,2022,Nombre de clients Internet par satellite (Wimax). Les données de l'Internet large bande fixe ne sont pas disponibles.,608.0
+2019,A,0,ITU estimate.,IT_NET_BBNDN,140,None,NUMBER,2025-03-24T00:00:00,2022,Nombre de clients Internet par satellite (Wimax). Les données de l'Internet large bande fixe ne sont pas disponibles.,499.0
+2021,A,0,ITU estimate.,IT_NET_BBNDN,140,None,NUMBER,2025-03-24T00:00:00,2022,Nombre de clients Internet par satellite (Wimax). Les données de l'Internet large bande fixe ne sont pas disponibles.,499.0
+2022,A,0,ITU estimate.,IT_NET_BBNDN,140,None,NUMBER,2025-03-24T00:00:00,2022,Nombre de clients Internet par satellite (Wimax). Les données de l'Internet large bande fixe ne sont pas disponibles.,820.0
+2010,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2019,client 256 kbit/s à 1 Mbit/s.,0.0
+2015,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2019,client 256 kbit/s à 1 Mbit/s.,1719.0
+2016,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2019,client 256 kbit/s à 1 Mbit/s.,524.0
+2017,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2019,client 256 kbit/s à 1 Mbit/s.,419.0
+2018,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2019,client 256 kbit/s à 1 Mbit/s.,413.0
+2019,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2019,client 256 kbit/s à 1 Mbit/s.,376.0
+2015,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2019,exclusivement clients ayant une souscription supérieure à 1 Mbit/s. Ce chiffre inclut les souscriptions de plus de 2 Mbit/s.,139.0
+2016,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2019,exclusivement clients ayant une souscription supérieure à 1 Mbit/s. Ce chiffre inclut les souscriptions de plus de 2 Mbit/s.,89.0
+2017,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2019,exclusivement clients ayant une souscription supérieure à 1 Mbit/s. Ce chiffre inclut les souscriptions de plus de 2 Mbit/s.,79.0
+2018,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2019,exclusivement clients ayant une souscription supérieure à 1 Mbit/s. Ce chiffre inclut les souscriptions de plus de 2 Mbit/s.,60.0
+2019,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2019,exclusivement clients ayant une souscription supérieure à 1 Mbit/s. Ce chiffre inclut les souscriptions de plus de 2 Mbit/s.,56.0
+2015,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_GE10M,NUMBER,2025-03-24T00:00:00,2019,,0.0
+2016,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_GE10M,NUMBER,2025-03-24T00:00:00,2019,,0.0
+2017,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_GE10M,NUMBER,2025-03-24T00:00:00,2019,,0.0
+2018,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_GE10M,NUMBER,2025-03-24T00:00:00,2019,,0.0
+2019,A,0,Autorité de Régulation des Communications Electroniques et de la Poste,IT_NET_BBNDN,140,IS_GE10M,NUMBER,2025-03-24T00:00:00,2019,,0.0
